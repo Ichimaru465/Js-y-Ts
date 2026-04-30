@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JumpBot - Blockchain Power</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Carga diferida del script como pide la guía -->
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">JumpBot</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Why Blockchain</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">How it Works</a></li>
+            </ul>
+        </nav>
+        <button class="btn btn-primary">Contact Us</button>
+    </header>
+
+    <main>
+        <!-- Sección Hero con Canvas -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Unleashing the Power<br>of <span class="highlight">Blockchain</span></h1>
+                <p>Transforming industries with secure, decentralized, and transparent technology.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Get Started with Blockchain</button>
+                    <button class="btn btn-outline">Discover How It Works</button>
+                </div>
+            </div>
+            <div class="hero-canvas-container">
+                <canvas id="networkCanvas"></canvas>
+            </div>
+        </section>
+
+        <!-- Sección Bento Grid -->
+        <section class="features">
+            <div class="section-header">
+                <h2>Why <span class="highlight">Blockchain?</span></h2>
+                <p>Blockchain is redefining trust in the digital world. Here's why it matters:</p>
+            </div>
+            
+            <div class="bento-grid" id="featureGrid">
+                <div class="bento-card">
+                    <div class="icon">📦</div>
+                    <h3>Decentralization</h3>
+                    <p>No single entity controls the system.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="icon">🔒</div>
+                    <h3>Security</h3>
+                    <p>Encrypted and tamper-proof data.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="icon">🔍</div>
+                    <h3>Transparency</h3>
+                    <p>Public, accountable transactions.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="icon">⚡</div>
+                    <h3>Efficiency</h3>
+                    <p>Faster, cost-effective processes.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
